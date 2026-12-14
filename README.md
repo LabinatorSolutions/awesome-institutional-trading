@@ -173,6 +173,7 @@ Order flow trading reads the *real-time battle* between buyers and sellers at th
 - [Jigsaw Trading Education](https://www.jigsawtrading.com/blog/) — The official Jigsaw trading blog that features a good list of lessons.
 - [Bookmap Resources](https://bookmap.com/knowledgebase) — Comprehensive knowledge base on reading the heatmap, liquidity, and order flow dynamics.
 - [Quantower Blog](https://help.quantower.com) — Technical documentation and educational content on footprint charts and volume analysis.
+- [Hyperliquid L4 Order Book vs. L2 & BBO Guide](https://hydromancer.xyz/blog/bbo-vs-l2book-vs-l4book) — Practical breakdown of BBO (L1), aggregated L2, and order-by-order L4 order book feeds, covering queue visibility, update channels, and historical order book replay.
 
 ---
 
