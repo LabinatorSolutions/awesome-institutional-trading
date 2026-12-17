@@ -242,6 +242,7 @@ TradingView is the most accessible charting platform globally. Learning Pine Scr
 - **[AlgoStorm Institutional Session Structure (ISS)](https://www.tradingview.com/u/AlgoStorm/)** — Time-anchored auction skeleton: Asia/London/NY session boxes, Globex overnight range, initial balance with day-type extensions, opening range, overnight inventory read.
 - **[AlgoStorm Expected Move Levels (EML)](https://www.tradingview.com/u/AlgoStorm/)** — Daily and weekly ±1/±2 expected-move bands from an ATM straddle, annualized IV or an ADR/AWR fallback, each converted to the same ×0.85 straddle convention; levels lock at the open, no repaint path.
 - **[AlgoStorm COT Positioning Index (COT-X)](https://www.tradingview.com/u/AlgoStorm/)** — Williams-style 0–100 stochastic of CFTC net positioning (commercials, large specs, nonreportables) via TradingView's official COT library; Tuesday snapshot, Friday release, swing context only.
+- **[Sidechair Pine Editor](https://sidechair.trading/pine)** — A browser editor that runs Pine Script v6 on live charts with a strategy tester. Extensions add order flow, options flow, dark pool and macro data to your scripts. No account needed to write and run.
 
 ---
 
