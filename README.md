@@ -279,6 +279,7 @@ Platforms that support genuine order flow analysis — footprint charts, volume 
 | [Bookmap](https://bookmap.com) | Best heatmap visualization of the order book. Ideal for seeing liquidity placement and absorption in real time. | Free tier available | Futures, Crypto, Stocks |
 | [Jigsaw Trader](https://www.jigsawtrading.com) | Purpose-built for tape reading and DOM trading. Excellent for short-term futures traders. | Paid | Futures |
 | [Exocharts](https://exocharts.com/) | The absolute standard for crypto order flow and footprint analysis. Built specifically for high-volatility digital assets. | Paid | Crypto |
+| [EdgeDepth Terminal](https://edgedepth.com/open-source) | Replay recorded markets locally to compare resting order book depth with executed volume on footprint charts. | Free, self-hosted | Crypto futures |
 | [Quantower](https://www.quantower.com) | Modern UI with footprint charts, volume profile, and multi-broker connectivity. Free version available. | Free tier available | Futures, Forex, Crypto |
 | [NinjaTrader](https://ninjatrader.com) | Free for simulation. Extensive ecosystem of add-ons. Popular for US futures markets. | Free (simulation) | Futures |
 | [MotiveWave](https://motivewave.com/) | Extremely powerful for Elliott Wave theory, harmonics, and volume footprint. Native macOS support. | Paid | Futures, Stocks, Forex, Crypto |
