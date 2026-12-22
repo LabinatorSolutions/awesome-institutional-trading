@@ -173,6 +173,7 @@ Order flow trading reads the *real-time battle* between buyers and sellers at th
 - [Jigsaw Trading Education](https://www.jigsawtrading.com/blog/) — The official Jigsaw trading blog that features a good list of lessons.
 - [Bookmap Resources](https://bookmap.com/knowledgebase) — Comprehensive knowledge base on reading the heatmap, liquidity, and order flow dynamics.
 - [Quantower Blog](https://help.quantower.com) — Technical documentation and educational content on footprint charts and volume analysis.
+- [CloudCraft Trade: Reading a DOM Heatmap](https://cloudcraft.trade/academy/en/kavram/dom-heatmap) explains how to distinguish resting Bitcoin orders from executed trades when a liquidity band disappears.
 
 ---
 
