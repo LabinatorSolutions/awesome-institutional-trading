@@ -217,6 +217,7 @@ Professional-grade tools built specifically for institutional order flow traders
 | --- | --- | --- |
 | **TradingView** | Free tier includes charting, replay, Pine Script access, and basic volume indicators. | [tradingview.com](https://www.tradingview.com) |
 | **CME Group FedWatch** | Tracks interest rate expectations — important macro context for futures traders. | [cmegroup.com/fedwatch](https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html) |
+| **Analogues Free Market Tools** | Free browser-based TPO / Market Profile Value Area calculator (POC, VAH, VAL), options calculators, delayed SPY/SPX dealer gamma charts, CFTC COT tracker, and downloadable 2027 OPEX / US Treasury auction .ics calendars. No sign-up or affiliate links. Research and education only. | [analogues.com/tools/value-area-calculator](https://analogues.com/tools/value-area-calculator/) |
 
 ---
 
