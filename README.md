@@ -296,6 +296,7 @@ Platforms that support genuine order flow analysis — footprint charts, volume 
 | **Nasdaq Data Link (Quandl)** | Extensive futures and financial datasets. Free tier available. | [data.nasdaq.com](https://data.nasdaq.com) |
 | **Glassnode** | The institutional standard for on-chain Bitcoin and Ethereum analytics (active addresses, exchange flows). | [glassnode.com](https://glassnode.com/) |
 | **CoinGlass** | Essential for crypto order flow: tracks liquidations, funding rates, and open interest across all major derivatives exchanges. | [coinglass.com](https://www.coinglass.com/) |
+| **Bitpont** | Compare long and short open interest by GMX market on Arbitrum. The public API returns the observation time for each snapshot. | [bitpont.com](https://www.bitpont.com/developers/free-access/) |
 | **CoinGecko** | The most reliable macro tracker for crypto market capitalization, volume, and API data integration. | [coingecko.com](https://www.coingecko.com/) |
 | **Polygon.io** | Real-time and historical market data with a generous free tier. REST and WebSocket APIs. | [polygon.io](https://polygon.io) |
 | **FRED (St. Louis Fed)** | Macroeconomic data essential for understanding interest rate environments and institutional positioning. | [fred.stlouisfed.org](https://fred.stlouisfed.org) |
