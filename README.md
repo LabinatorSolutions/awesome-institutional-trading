@@ -217,6 +217,7 @@ Professional-grade tools built specifically for institutional order flow traders
 | --- | --- | --- |
 | **TradingView** | Free tier includes charting, replay, Pine Script access, and basic volume indicators. | [tradingview.com](https://www.tradingview.com) |
 | **CME Group FedWatch** | Tracks interest rate expectations — important macro context for futures traders. | [cmegroup.com/fedwatch](https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html) |
+| **PerpLog Hyperliquid Calculator** | Estimate execution costs and break-even prices for standard and HIP-3 perpetual futures, including builder and deployer fees. | [perplog.app](https://perplog.app/tools/hyperliquid-pnl-calculator) |
 
 ---
 
